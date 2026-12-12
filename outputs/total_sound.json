@@ -1,0 +1,104 @@
+{
+ "02_Durban": [
+  {
+   "unit": "8230_ST600_8230.1.48000",
+   "minutes": 43920,
+   "median_broadband_db": 94.94131469726562,
+   "median_vessel_band_db": 90.76529693603516
+  }
+ ],
+ "03_Cape_Recife": [
+  {
+   "unit": "8210_ST600_8210.1.48000",
+   "minutes": 5400,
+   "median_broadband_db": 97.80961608886719,
+   "median_vessel_band_db": 90.99555206298828
+  }
+ ],
+ "04_Bird_Island": [
+  {
+   "unit": "URN.BirdIsland.2022_6509.1.24000",
+   "minutes": 43173,
+   "median_broadband_db": 111.50385284423828,
+   "median_vessel_band_db": 105.1352767944336
+  },
+  {
+   "unit": "URN_8321_8321.1.12000",
+   "minutes": 720,
+   "median_broadband_db": 93.32483673095703,
+   "median_vessel_band_db": 91.66593933105469
+  }
+ ],
+ "05_St_Croix_Island": [
+  {
+   "unit": "URN.BirdIsland.2022_6509.1.24000",
+   "minutes": 43120,
+   "median_broadband_db": 106.688232421875,
+   "median_vessel_band_db": 105.00276184082031
+  },
+  {
+   "unit": "URN.StCroix.2022_6509.1.24000",
+   "minutes": 66598,
+   "median_broadband_db": 108.53990173339844,
+   "median_vessel_band_db": 106.4756851196289
+  },
+  {
+   "unit": "URN_8321_8321.1.12000",
+   "minutes": 131544,
+   "median_broadband_db": 91.86601257324219,
+   "median_vessel_band_db": 89.60739135742188
+  }
+ ],
+ "06_Riy_Banks": [
+  {
+   "unit": "8230_ST600_8230.1.48000",
+   "minutes": 3600,
+   "median_broadband_db": 92.55233001708984,
+   "median_vessel_band_db": 87.6134033203125
+  }
+ ],
+ "07_St_Francis": [
+  {
+   "unit": "SM2M_Cape_StFrancis_SM2M.1.48000",
+   "minutes": 139993,
+   "median_broadband_db": 102.96414184570312,
+   "median_vessel_band_db": 99.805908203125
+  }
+ ],
+ "09_Fish_Hoek": [
+  {
+   "unit": "ST300_201650217_ST201650217.1.96000",
+   "minutes": 37683,
+   "median_broadband_db": 82.02008056640625,
+   "median_vessel_band_db": 80.48960876464844
+  },
+  {
+   "unit": "ST300_5344_ST5344.1.96000",
+   "minutes": 3779,
+   "median_broadband_db": 85.2589340209961,
+   "median_vessel_band_db": 82.85832977294922
+  }
+ ],
+ "10_Sea_Point": [
+  {
+   "unit": "ST300_201650217_ST201650217.1.96000",
+   "minutes": 3298,
+   "median_broadband_db": 84.69942474365234,
+   "median_vessel_band_db": 78.23204040527344
+  }
+ ],
+ "13_Saldhana_Bay": [
+  {
+   "unit": "ST300_5344_ST5344.1.96000",
+   "minutes": 59713,
+   "median_broadband_db": 80.73462677001953,
+   "median_vessel_band_db": 78.89299011230469
+  },
+  {
+   "unit": "ST500_5350_ST500_5350.1.48000",
+   "minutes": 73019,
+   "median_broadband_db": 86.20662689208984,
+   "median_vessel_band_db": 83.00403594970703
+  }
+ ]
+}

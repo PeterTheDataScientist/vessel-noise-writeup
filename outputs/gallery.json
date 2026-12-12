@@ -1,0 +1,41 @@
+{
+ "n_model_events": 1857,
+ "panels": [
+  {
+   "panel": "a",
+   "rule": "Largest 50-400 Hz rise",
+   "station": "13_Saldhana_Bay",
+   "peak_time_export": "2023-03-10 11:48",
+   "peak_score": 26.55615234375,
+   "ship_rise_db": 67.78114318847656,
+   "high_rise_db": 42.19785690307617
+  },
+  {
+   "panel": "b",
+   "rule": "Median rise",
+   "station": "05_St_Croix_Island",
+   "peak_time_export": "2022-05-23 22:58",
+   "peak_score": 46.147071838378906,
+   "ship_rise_db": 17.867271423339844,
+   "high_rise_db": 9.120872497558594
+  },
+  {
+   "panel": "c",
+   "rule": "Smallest rise",
+   "station": "02_Durban",
+   "peak_time_export": "2025-11-13 03:24",
+   "peak_score": 20.279836654663086,
+   "ship_rise_db": -6.716278076171875,
+   "high_rise_db": -5.2225341796875
+  },
+  {
+   "panel": "d",
+   "rule": "Largest 2-5 kHz rise relative to 50-400 Hz",
+   "station": "05_St_Croix_Island",
+   "peak_time_export": "2024-04-30 03:24",
+   "peak_score": 37.12797164916992,
+   "ship_rise_db": 7.9183349609375,
+   "high_rise_db": 31.27794647216797
+  }
+ ]
+}

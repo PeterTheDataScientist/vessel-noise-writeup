@@ -1,0 +1,110 @@
+{
+ "shuffle": {
+  "02_Durban": {
+   "share_shuffled": 2.2768670309653916e-05,
+   "share_real": 0.08066939890710383,
+   "events_shuffled": 1
+  },
+  "03_Cape_Recife": {
+   "share_shuffled": 0.0,
+   "share_real": 0.03666666666666667,
+   "events_shuffled": 0
+  },
+  "04_Bird_Island": {
+   "share_shuffled": 0.0002050440844781628,
+   "share_real": 0.007723327182010799,
+   "events_shuffled": 1
+  },
+  "05_St_Croix_Island": {
+   "share_shuffled": 7.875255945818238e-05,
+   "share_real": 0.09665011481294195,
+   "events_shuffled": 10
+  },
+  "06_Riy_Banks": {
+   "share_shuffled": 0.0,
+   "share_real": 0.1272222222222222,
+   "events_shuffled": 0
+  },
+  "07_St_Francis": {
+   "share_shuffled": 0.0,
+   "share_real": 0.003471602151536148,
+   "events_shuffled": 0
+  },
+  "09_Fish_Hoek": {
+   "share_shuffled": 0.0,
+   "share_real": 0.026168539867830784,
+   "events_shuffled": 0
+  },
+  "10_Sea_Point": {
+   "share_shuffled": 0.0,
+   "share_real": 0.04214675560946028,
+   "events_shuffled": 0
+  },
+  "13_Saldhana_Bay": {
+   "share_shuffled": 0.0026670282976222763,
+   "share_real": 0.15015972033872765,
+   "events_shuffled": 66
+  }
+ },
+ "idw": {
+  "10_Sea_Point": {
+   "observed": 0.04214675560946028,
+   "predicted": 0.03361039835967489,
+   "abs_error": 0.008536357249785395,
+   "nearest_km": 25.940373518031418
+  },
+  "13_Saldhana_Bay": {
+   "observed": 0.15015972033872765,
+   "predicted": 0.03706224137124754,
+   "abs_error": 0.11309747896748011,
+   "nearest_km": 103.7643871196001
+  },
+  "02_Durban": {
+   "observed": 0.08066939890710383,
+   "predicted": 0.05794385512904029,
+   "abs_error": 0.022725543778063538,
+   "nearest_km": 631.7765402273823
+  },
+  "03_Cape_Recife": {
+   "observed": 0.03666666666666667,
+   "predicted": 0.10602080973844664,
+   "abs_error": 0.06935414307177998,
+   "nearest_km": 17.795365134674107
+  },
+  "04_Bird_Island": {
+   "observed": 0.007723327182010799,
+   "predicted": 0.09360221131969226,
+   "abs_error": 0.08587888413768147,
+   "nearest_km": 38.55915783210299
+  },
+  "05_St_Croix_Island": {
+   "observed": 0.09665011481294195,
+   "predicted": 0.0771494235580021,
+   "abs_error": 0.019500691254939848,
+   "nearest_km": 22.043047479415716
+  },
+  "06_Riy_Banks": {
+   "observed": 0.1272222222222222,
+   "predicted": 0.053254554717128616,
+   "abs_error": 0.07396766750509359,
+   "nearest_km": 17.795365134674107
+  },
+  "07_St_Francis": {
+   "observed": 0.003471602151536148,
+   "predicted": 0.07156848968686602,
+   "abs_error": 0.06809688753532987,
+   "nearest_km": 70.45375988384329
+  },
+  "09_Fish_Hoek": {
+   "observed": 0.026168539867830784,
+   "predicted": 0.04635900807831589,
+   "abs_error": 0.020190468210485105,
+   "nearest_km": 25.940373518031418
+  }
+ },
+ "idw_summary": {
+  "mean_abs_error": 0.05348312463451543,
+  "mean_observed": 0.06343092752872226,
+  "relative_error": 0.8431710952089997
+ }
+}
