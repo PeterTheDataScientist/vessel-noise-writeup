@@ -1,0 +1,1 @@
+HearMyShip v1 small-vessel spectra (Shipton et al. 2025, ScienceDB doi 10.57760/sciencedb.13099, licence CC0), converted to the 25 challenge bands. See the main README for how the conversion was done.
